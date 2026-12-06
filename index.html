@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#FAF9F6">
+<meta name="description" content="BizGlow AI empowers Nigerian entrepreneurs with business strategy, marketing content and AI-powered growth tools.">
+<title>BizGlow AI — Build Smarter. Grow Bolder.</title>
+
+<style>
+:root{
+--gold:#C6A56B;
+--gold-dark:#A8864E;
+--ivory:#FAF9F6;
+--black:#171717;
+--muted:#77736B;
+--beige:#E8DFD0;
+--white:#FFFFFF;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;background:var(--ivory);color:var(--black);line-height:1.65}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+.container{width:min(1120px,90%);margin:auto}
+nav{background:#fff;border-bottom:1px solid #eee;padding:20px 5%;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:850;font-size:25px;letter-spacing:-1px}
+.logo span{color:var(--gold)}
+.navlinks{display:flex;gap:28px;align-items:center;font-size:14px}
+.btn{display:inline-block;padding:13px 23px;border-radius:7px;font-weight:700;border:1px solid transparent}
+.btn-gold{background:var(--gold);color:white}
+.btn-gold:hover{background:var(--gold-dark)}
+.btn-outline{border-color:var(--gold);background:transparent}
+.btn-black{background:var(--black);color:#fff}
+.hero{padding:95px 0 85px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center}
+.eyebrow{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:2px;color:var(--gold-dark)}
+h1{font-size:clamp(42px,6vw,72px);letter-spacing:-3px;line-height:1.08;margin:20px 0}
+h1 span{color:var(--gold)}
+.hero-copy{font-size:18px;color:var(--muted);max-width:570px;margin-bottom:28px}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+.hero-panel{background:white;padding:34px;border-radius:20px;border:1px solid var(--beige);box-shadow:0 25px 70px #00000008}
+.hero-panel h2{font-size:27px;margin:14px 0}
+.panel-item{padding:17px;margin-top:13px;background:var(--ivory);border-radius:10px}
+.panel-item strong{display:block}
+section{padding:82px 0}
+.section-heading{text-align:center;max-width:650px;margin:0 auto 42px}
+.section-heading h2{font-size:clamp(30px,4vw,44px);letter-spacing:-1.5px;margin:12px 0}
+.section-heading p{color:var(--muted)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature{background:#fff;border:1px solid #eee;border-radius:15px;padding:28px;transition:.2s}
+.feature:hover{transform:translateY(-3px);border-color:var(--gold)}
+.feature-icon{font-size:28px;color:var(--gold)}
+.feature h3{margin:12px 0}
+.feature p{font-size:14px;color:var(--muted)}
+.builder-section{background:#F1EDE5}
+.builder{max-width:850px;margin:auto;background:white;padding:35px;border:1px solid var(--beige);border-radius:18px}
+label{display:block;font-size:14px;font-weight:700;margin:17px 0 7px}
+input,select,textarea{width:100%;padding:14px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#222}
+textarea{min-height:115px;resize:vertical}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.result{display:none;margin-top:25px;padding:25px;background:var(--ivory);border:1px solid var(--beige);border-radius:12px}
+.result pre{white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit}
+.small-note{font-size:12px;color:var(--muted);margin-top:15px}
+.pricing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.price-card{background:#fff;border:1px solid #eee;border-radius:15px;padding:28px}
+.price-card.featured{border:2px solid var(--gold);position:relative}
+.price-card h3{margin-bottom:10px}
+.price{font-size:31px;font-weight:850;letter-spacing:-1px}
+.price span{font-size:13px;font-weight:400;color:var(--muted);letter-spacing:0}
+.price-card p{color:var(--muted);font-size:14px;margin:12px 0 20px}
+.price-card ul{list-style:none;font-size:14px;color:#555}
+.price-card li{margin:9px 0}
+.price-card li:before{content:"✓ ";color:var(--gold-dark);font-weight:bold}
+.cta{background:var(--black);color:white;text-align:center;padding:70px 25px;border-radius:20px}
+.cta h2{font-size:38px;margin-bottom:12px}
+.cta p{color:#ccc;margin-bottom:25px}
+footer{background:#171717;color:white;padding:35px 0;margin-top:70px}
+.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer p{font-size:13px;color:#bbb}
+.gold-text{color:var(--gold)}
+@media(max-width:900px){
+.pricing-grid{grid-template-columns:repeat(2,1fr)}
+.features{grid-template-columns:repeat(2,1fr)}
+.hero-grid{gap:30px}
+}
+@media(max-width:650px){
+.navlinks a:not(.nav-cta){display:none}
+.hero{padding:60px 0}
+.hero-grid{grid-template-columns:1fr}
+.features,.pricing-grid,.form-grid{grid-template-columns:1fr}
+.builder{padding:22px}
+h1{letter-spacing:-2px}
+section{padding:60px 0}
+.cta h2{font-size:30px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#" class="logo">BizGlow<span>AI</span></a>
+<div class="navlinks">
+<a href="#features">Features</a>
+<a href="#builder">AI Builder</a>
+<a href="#pricing">Pricing</a>
+<a class="btn btn-gold nav-cta" href="#builder">Get Started</a>
+</div>
+</nav>
+
+<header class="hero">
+<div class="container hero-grid">
+<div>
+<div class="eyebrow">Your ambition deserves a platform</div>
+<h1>Build smarter.<br><span>Market better.</span><br>Glow bigger.</h1>
+<p class="hero-copy">Your business growth companion. Discover powerful tools to build your brand, create compelling marketing and grow your business with confidence.</p>
+<div class="hero-buttons">
+<a class="btn btn-gold" href="#builder">Build My Business Plan →</a>
+<a class="btn btn-outline" href="#features">Explore Features</a>
+</div>
+</div>
+<div class="hero-panel">
+<div class="eyebrow">Welcome to a brighter way to grow</div>
+<h2>Your ideas.<br>Your business.<br>Your next level.</h2>
+<p style="color:var(--muted)">Everything you need to move from business ideas to purposeful marketing.</p>
+<div class="panel-item">✦ <strong>Business Strategy</strong>Find your brand direction.</div>
+<div class="panel-item">✦ <strong>Marketing Creation</strong>Turn ideas into content.</div>
+<div class="panel-item">✦ <strong>Business Growth</strong>Build customer connections.</div>
+</div>
+</div>
+</header>
+
+<section id="features">
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">Your business toolkit</div>
+<h2>Big ambition. Smarter tools.</h2>
+<p>Practical marketing and business resources designed with ambitious entrepreneurs in mind.</p>
+</div>
+<div class="features">
+<div class="feature"><div class="feature-icon">✧</div><h3>AI Business Builder</h3><p>Generate a business positioning statement, customer profile and starter growth plan.</p></div>
+<div class="feature"><div class="feature-icon">✎</div><h3>Marketing Studio</h3><p>Create engaging social media captions and promotional campaign ideas.</p></div>
+<div class="feature"><div class="feature-icon">▶</div><h3>Video Ad Creator</h3><p>Develop compelling short-form video ad concepts and scripts for your products.</p></div>
+<div class="feature"><div class="feature-icon">◇</div><h3>Brand Identity</h3><p>Explore business names, taglines, positioning and brand personality.</p></div>
+<div class="feature"><div class="feature-icon">✉</div><h3>WhatsApp Marketing</h3><p>Draft engaging promotional messages and thoughtful customer follow-ups.</p></div>
+<div class="feature"><div class="feature-icon">⌂</div><h3>Website Copy</h3><p>Get a useful starting point for your business homepage and product descriptions.</p></div>
+</div>
+</div>
+</section>
+
+<section class="builder-section" id="builder">
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">Your idea starts here</div>
+<h2>Build your business blueprint.</h2>
+<p>Tell us about your business and get a practical starter plan.</p>
+</div>
+<div class="builder">
+<form id="businessForm">
+<div class="form-grid">
+<div><label for="businessName">Business name</label><input id="businessName" placeholder="e.g. Ada's Treats" required></div>
+<div><label for="category">Business category</label>
+<select id="category"><option>Fashion</option><option>Beauty & Skincare</option><option>Food & Drinks</option><option>Technology</option><option>Education</option><option>Health</option><option>Retail</option><option>Professional Services</option><option>Other</option></select></div>
+</div>
+<label for="offer">What do you sell or offer?</label>
+<textarea id="offer" placeholder="Describe your products or services..." required></textarea>
+<div class="form-grid">
+<div><label for="audience">Target customers</label><input id="audience" placeholder="e.g. students, busy professionals"></div>
+<div><label for="location">Business location</label><input id="location" placeholder="e.g. Abuja, Nigeria"></div>
+</div>
+<label for="goal">Your biggest business goal</label>
+<select id="goal"><option>Attract more customers</option><option>Increase sales</option><option>Build brand awareness</option><option>Launch a new business</option><option>Improve social media marketing</option></select>
+<button class="btn btn-gold" style="width:100%;margin-top:24px" type="submit">Generate My Starter Blueprint ✨</button>
+</form>
+<div class="result" id="result"><h3>Your Blueprint</h3><pre id="resultText"></pre><button class="btn btn-black" id="copyButton">Copy Blueprint</button></div>
+<p class="small-note">Demo version: outputs are template-generated, not live AI responses. Secure AI integration and account-based usage tracking will be added later.</p>
+</div>
+</div>
+</section>
+
+<section id="pricing">
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">Simple, premium plans</div>
+<h2>Invest in your business glow.</h2>
+<p>Choose the capacity that matches your ambitions. Prices below are proposed launch pricing.</p>
+</div>
+<div class="pricing-grid">
+<div class="price-card">
+<h3>Free</h3>
+<div class="price">₦0</div>
+<p>Experience BizGlow AI.</p>
+<ul><li>1 free generation total</li><li>Explore the platform</li><li>Starter business blueprint</li></ul>
+</div>
+<div class="price-card">
+<h3>Starter</h3>
+<div class="price">₦7,500<span>/month</span></div>
+<p>For emerging businesses.</p>
+<ul><li>30 generations monthly</li><li>Marketing content ideas</li><li>Business planning tools</li></ul>
+</div>
+<div class="price-card featured">
+<div class="eyebrow">Popular choice</div>
+<h3>Pro</h3>
+<div class="price">₦19,500<span>/month</span></div>
+<p>For ambitious growing brands.</p>
+<ul><li>150 generations monthly</li><li>Expanded marketing tools</li><li>Campaign planning</li></ul>
+</div>
+<div class="price-card">
+<h3>Business</h3>
+<div class="price">₦45,000<span>/month</span></div>
+<p>For businesses ready to scale.</p>
+<ul><li>500 generations monthly</li><li>Advanced business tools</li><li>High-volume content planning</li></ul>
+</div>
+</div>
+<p class="small-note" style="text-align:center">Subscription billing and generation limits are not yet activated. These are displayed plan proposals.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="cta">
+<div class="eyebrow">Your next chapter starts now</div>
+<h2>It's time for your business to glow.</h2>
+<p>Start with an idea. Build with intention. Grow with confidence.</p>
+<a href="#builder" class="btn btn-gold">Create Your Blueprint →</a>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container footer-row">
+<div><a href="#" class="logo">BizGlow<span>AI</span></a><p>Tools for ambitious Nigerian businesses.</p></div>
+<p>© 2026 BizGlow AI. All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+document.getElementById("businessForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+const name=document.getElementById("businessName").value.trim();
+const category=document.getElementById("category").value;
+const offer=document.getElementById("offer").value.trim();
+const audience=document.getElementById("audience").value.trim()||"customers who need your offer";
+const location=document.getElementById("location").value.trim()||"your market";
+const goal=document.getElementById("goal").value;
+
+const blueprint=
+"✦ BIZGLOW AI STARTER BLUEPRINT\n\n"+
+"BUSINESS: "+name+"\nCATEGORY: "+category+"\n\n"+
+"POSITIONING\n"+name+" is a "+category.toLowerCase()+" business offering "+offer+". Focus on delivering a memorable customer experience and communicating your value clearly.\n\n"+
+"IDEAL CUSTOMER\n"+audience+" in "+location+". Learn their needs, preferences and the problems they want solved.\n\n"+
+"PRIMARY GOAL\n"+goal+". Create a consistent message that explains what you offer, why it matters and how customers can take the next step.\n\n"+
+"CONTENT IDEAS\n1. Share the story behind "+name+".\n2. Demonstrate how your offer helps customers.\n3. Answer a common customer question.\n4. Share a behind-the-scenes moment.\n5. Present genuine customer feedback with permission.\n\n"+
+"SAMPLE SOCIAL CAPTION\nDiscover "+name+" ✨ We offer "+offer+" designed with you in mind. Get in touch to learn more and find the right option for you!\n\n"+
+"VIDEO AD CONCEPT\nHOOK: Introduce a customer need or desire.\nDEMO: Show "+offer+" in an engaging, clear way.\nBENEFIT: Explain why it matters to your target audience.\nCTA: Invite viewers to message or visit your business.\n\n"+
+"WHATSAPP MESSAGE\nHello! Thank you for your interest in "+name+". We'd love to tell you more about "+offer+". What would you like to know?\n\n"+
+"NEXT ACTION\nPlan seven days of useful content, track enquiries and learn which messages resonate with customers.";
+
+document.getElementById("resultText").textContent=blueprint;
+document.getElementById("result").style.display="block";
+document.getElementById("result").scrollIntoView({behavior:"smooth"});
+});
+
+document.getElementById("copyButton").addEventListener("click",async function(){
+const text=document.getElementById("resultText").textContent;
+try{
+await navigator.clipboard.writeText(text);
+this.textContent="Copied successfully!";
+}catch(err){
+this.textContent="Please select and copy the blueprint manually.";
+}
+});
+</script>
+
+</body>
+</html>
